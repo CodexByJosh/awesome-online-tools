@@ -2626,6 +2626,14 @@
     "featured": false
   },
   {
+    "name": "UMD Online Equalizer",
+    "url": "https://umd.designoasisco.com/audio-equalizer",
+    "description": "Adjust bass, midrange and treble in audio files with fixed-band and ten-band live equalizer modes, preview and comparison, processed locally without uploads.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
     "featured": false,
